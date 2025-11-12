@@ -1,4 +1,4 @@
-package com.magicdragonstories
+package com.funyroobitstories
 
 import android.app.Application
 import com.facebook.react.PackageList

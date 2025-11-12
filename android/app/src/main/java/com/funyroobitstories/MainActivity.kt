@@ -1,4 +1,4 @@
-package com.magicdragonstories
+package com.funyroobitstories
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

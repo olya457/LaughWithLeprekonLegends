@@ -95,7 +95,7 @@ export default function MainTabs() {
 }
 
 const GOLD = '#FFE86A';
-const GREEN2 = '#6a0e0eff';
+const GREEN2 = '#045409ff';
 
 const styles = StyleSheet.create({
   icon: { width: 28, height: 28 },

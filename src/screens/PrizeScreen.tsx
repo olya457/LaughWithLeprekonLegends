@@ -9,8 +9,8 @@ import { unlockWallpaper, type WallpaperId, WALLS } from './CollectionNoDataScre
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 
 const GOLD = '#FFFF6A';
-const CARD_BG = '#a72020ff';
-const CARD_INNER = '#6a0e0eff';
+const CARD_BG = '#2b6c34ff';
+const CARD_INNER = '#045409ff';
 
 type Phase = 'grid' | 'empty' | 'prize';
 

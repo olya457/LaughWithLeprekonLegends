@@ -20,8 +20,8 @@ import type { RootStackParamList } from '../navigation/types';
 type SavedItem = { id: string; text: string; author: 'Finny' | 'Seamus' | 'Laughy'; ts: number };
 
 const GOLD = '#FFFF6A';
-const CARD_BG = '#a72020ff';
-const CARD_INNER = '#6a0e0eff';
+const CARD_BG = '#2b6c34ff';
+const CARD_INNER = '#045409ff';
 
 export default function SavedNoSaveScreen() {
   const nav = useNavigation<NativeStackNavigationProp<RootStackParamList>>();
