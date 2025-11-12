@@ -18,7 +18,7 @@ import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 
 const GOLD = '#FFFF6A';
-const CARD_BG = '#539C12';
+const CARD_BG = '#6a0e0eff';
 
 type Lepre = 'Finny' | 'Seamus';
 type Mode = 'profile' | 'joke';

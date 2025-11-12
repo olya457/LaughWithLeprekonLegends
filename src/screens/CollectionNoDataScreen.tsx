@@ -10,8 +10,8 @@ import type { RootStackParamList } from '../navigation/types';
 import { CameraRoll } from '@react-native-camera-roll/camera-roll';
 
 const GOLD = '#FFFF6A';
-const CARD_BG = '#2E7E0E';
-const CARD_INNER = '#3F8F12';
+const CARD_BG = '#a72020ff';
+const CARD_INNER = '#6a0e0eff';
 
 export type WallpaperId = 'chest' | 'laugh' | 'rainbow' | 'hat';
 

@@ -1,4 +1,4 @@
-package com.laugh.with.leprekon.legends
+package com.magicdragonstories
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

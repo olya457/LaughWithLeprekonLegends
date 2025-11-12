@@ -9,8 +9,8 @@ import { unlockWallpaper, type WallpaperId, WALLS } from './CollectionNoDataScre
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 
 const GOLD = '#FFFF6A';
-const CARD_BG = '#2E7E0E';
-const CARD_INNER = '#3F8F12';
+const CARD_BG = '#a72020ff';
+const CARD_INNER = '#6a0e0eff';
 
 type Phase = 'grid' | 'empty' | 'prize';
 
@@ -167,10 +167,12 @@ export default function PrizeScreen() {
                 <Image source={WALLS[prizeId].image} style={s.preview} resizeMode="cover" />
               </View>
               <View style={s.row}>
-                <Pressable style={[s.secondary, { flex: 1, marginRight: 8 }]} onPress={() => { setSelected(null); setPhase('grid'); }}>
-                  <Text style={s.secondaryText}>K</Text>
+         
+                <Pressable style={[s.secondary, s.flexButton, s.smallHPad, { marginRight: 8 }]} onPress={() => { setSelected(null); setPhase('grid'); }}>
+                  <Text style={s.secondaryText}>Back</Text>
                 </Pressable>
-                <Pressable style={[s.primary, { flex: 1, marginLeft: 8 }]} onPress={onShare}>
+            
+                <Pressable style={[s.primary, s.flexButton, s.smallHPad, { marginLeft: 8, marginTop: 0 }]} onPress={onShare}>
                   <Text style={s.primaryText}>Share</Text>
                 </Pressable>
               </View>
@@ -220,6 +222,9 @@ const s = StyleSheet.create({
   preview: { width: '100%', height: '100%' },
 
   row: { flexDirection: 'row' },
+
+  flexButton: { flex: 1, alignSelf: 'stretch', minWidth: 0, marginTop: 0 },
+  smallHPad: { paddingHorizontal: 16 }, 
 
   footerHint: { alignItems: 'center', marginTop: 8 },
   hintText: { color: '#fff', opacity: 0.9, fontWeight: '800' },

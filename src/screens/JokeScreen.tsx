@@ -19,8 +19,8 @@ import type { RootStackParamList } from '../navigation/types';
 type Nav = NativeStackNavigationProp<RootStackParamList>;
 
 const GOLD = '#FFFF6A';
-const CARD_BG = '#2E7E0E';
-const CARD_INNER = '#3F8F12';
+const CARD_BG = '#a72020ff';
+const CARD_INNER = '#6a0e0eff';
 
 type Phase = 'start' | 'write' | 'loading' | 'result_funny' | 'result_flat';
 

@@ -1,4 +1,4 @@
-package com.laugh.with.leprekon.legends
+package com.magicdragonstories
 
 import android.app.Application
 import com.facebook.react.PackageList
